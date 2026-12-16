@@ -3,11 +3,11 @@
 ## Roles
 **Math behind**
 
-Holova Maria, Anton Podluzhnyi, Bogdan Dyachenko
+[Maria Holova](https://github.com/MariaHolova), [Anton Podluzhnyi](https://github.com/2L8-k), [Bogdan Dyachenko](https://github.com/bohdan212-loc)
 
 **Programming**
 
-Kostiuk Kyrylo, Maria Rusakova
+[Kostiuk Kyrylo](https://github.com/kiruhakost), [Maria Rusakova](https://github.com/mariia-009)
 
 **Presentation**
 
