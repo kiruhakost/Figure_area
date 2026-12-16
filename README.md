@@ -11,7 +11,7 @@
 
 **Presentation**
 
-Maria Rusakova
+Maria Rusakova, Holova Maria
 
 
 ## Tasks
