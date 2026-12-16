@@ -7,11 +7,11 @@
 
 **Programming**
 
-[Kostiuk Kyrylo](https://github.com/kiruhakost), [Maria Rusakova](https://github.com/mariia-009)
+[Kyrylo Kostiuk](https://github.com/kiruhakost), [Maria Rusakova](https://github.com/mariia-009)
 
 **Presentation**
 
-Maria Rusakova
+Maria Rusakova, Maria Holova
 
 
 ## Tasks
